@@ -1,16 +1,20 @@
-## Hi there 👋
+CineCinch FFmpeg source bundle — tag: ffmpeg-20260112-001
 
-<!--
-**CineCinch/CineCinch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Included files:
 
-Here are some ideas to get you started:
+ffmpeg-version.txt (FFmpeg -version output)
+ffprobe-version.txt (FFprobe -version output)
+ffmpeg-buildconf.txt (FFmpeg -buildconf output)
+ffmpeg-sha256.txt (SHA256 of ffmpeg.exe)
+ffprobe-sha256.txt (SHA256 of ffprobe.exe)
+LICENSE_FFMPEG.txt
+README_FFMPEG.txt
+ffmpeg -version output:
+ffmpeg version 2026-01-07-git-af6a1dd0b2-essentials_build-www.gyan.dev
+built with gcc 15.2.0 (Rev8, Built by MSYS2 project)
+configuration: --enable-gpl --enable-libx265 [truncated for brevity]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Build metadata:
+
+FFmpeg binary SHA256: F0A6F6A05F728EB6FE314BD0E3A525ED2CF2432432FA8CEC47719561C0AF5EBE
+(See attached ffmpeg-version.txt, ffprobe-version.txt, and ffmpeg-buildconf.txt for full details.)
